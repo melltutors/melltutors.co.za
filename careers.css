@@ -121,9 +121,8 @@
 .careers-value-item-leadership .compass-needle-south { fill:#70a99a; stroke:none; }
 .careers-value-item-leadership .compass-pin { fill:#f3f1ea; stroke:#0c2320; stroke-width:1.5; }
 .careers-value-item-growth .sprout-leaf { fill:url(#sprout-teal); stroke:none; }
-.careers-value-item-growth .sprout-vein { fill:none; stroke:#0c2320; stroke-width:1.5; stroke-linecap:round; }
-.careers-value-item-growth .sprout-stem,
-.careers-value-item-growth .sprout-root { fill:none; stroke:url(#sprout-teal); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+.careers-value-item-growth .sprout-vein { fill:#0c2320; stroke:none; }
+.careers-value-item-growth .sprout-stem { fill:url(#sprout-teal); stroke:none; }
 .careers-value-copy {
  position:relative;
  flex:1;
