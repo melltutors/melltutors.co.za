@@ -90,7 +90,7 @@
 .careers-value-item {
  display:flex;
  flex-direction:column;
- align-items:center;
+ align-items:stretch;
  min-width:0;
 }
 .careers-value-icon {
@@ -98,32 +98,38 @@
  flex:none;
  width:120px;
  height:120px;
- margin:0 auto;
+ margin:24px clamp(16px,2.1vw,32px) 16px;
  stroke:currentColor;
  stroke-width:2;
  stroke-linecap:round;
  stroke-linejoin:round;
  fill:none;
 }
+.careers-value-divider {
+ height:0;
+ margin:0 clamp(16px,2.1vw,32px);
+ border:0;
+ border-top:1px solid #f3f5f05c;
+}
 .careers-value-item-compassion .careers-value-icon { color:#78374c; }
 .careers-value-item-compassion .heart-shape { fill:url(#heart-gradient); stroke:none; }
-.careers-value-item-leadership .careers-value-icon { color:#151b19; }
+.careers-value-item-leadership .careers-value-icon { color:#f0eee7; }
 .careers-value-item-leadership .compass-rim,
-.careers-value-item-leadership .compass-bulge { fill:none; stroke:#555d58; stroke-width:1.9; }
+.careers-value-item-leadership .compass-bulge { fill:none; stroke:#f0eee7; stroke-width:1.9; }
 .careers-value-item-leadership .compass-bulge { stroke-linecap:round; }
-.careers-value-item-leadership .compass-ticks { fill:none; stroke:#151b19; stroke-width:1.8; stroke-linecap:round; }
-.careers-value-item-leadership .compass-needle-north { fill:#17695e; stroke:none; }
-.careers-value-item-leadership .compass-needle-south { fill:#105348; stroke:none; }
-.careers-value-item-leadership .compass-pin { fill:#faf9f6; stroke:#151b19; stroke-width:1.5; }
+.careers-value-item-leadership .compass-ticks { fill:none; stroke:#f0eee7; stroke-width:1.8; stroke-linecap:round; }
+.careers-value-item-leadership .compass-needle-north { fill:#69b3a4; stroke:none; }
+.careers-value-item-leadership .compass-needle-south { fill:#17695e; stroke:none; }
+.careers-value-item-leadership .compass-pin { fill:#0c2320; stroke:#f0eee7; stroke-width:1.5; }
 .careers-value-item-growth .careers-value-icon { color:#17695e; }
 .careers-value-item-growth .sprout-leaf { fill:url(#sprout-teal); stroke:none; }
-.careers-value-item-growth .sprout-vein { fill:none; stroke:#faf9f6; stroke-width:1.5; stroke-linecap:round; }
+.careers-value-item-growth .sprout-vein { fill:none; stroke:#f0eee7; stroke-width:1.5; stroke-linecap:round; }
 .careers-value-item-growth .sprout-stem,
 .careers-value-item-growth .sprout-root { fill:none; stroke:url(#sprout-teal); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
 .careers-value-copy {
  position:relative;
  flex:1;
- padding:clamp(20px,2vw,28px) clamp(16px,2.1vw,32px) clamp(22px,2.4vw,36px);
+ padding:18px clamp(16px,2.1vw,32px) clamp(22px,2.4vw,36px);
  background:var(--value-panel);
 }
 .careers-value h3 {
