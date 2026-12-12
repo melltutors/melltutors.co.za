@@ -96,8 +96,8 @@
 .careers-value-icon {
  display:block;
  flex:none;
- width:52px;
- height:52px;
+ width:72px;
+ height:72px;
  margin:0 auto 20px;
  stroke:currentColor;
  stroke-width:1.8;
@@ -106,12 +106,23 @@
  fill:none;
 }
 .careers-value-item-compassion .careers-value-icon { color:#0c2320; }
-.careers-value-item-compassion .careers-value-icon path:first-child { fill:#fff; stroke:#0c2320; stroke-width:2.2; }
-.careers-value-item-leadership .careers-value-icon { color:#876622; }
-.careers-value-item-growth .careers-value-icon { color:#176b5e; }
-.careers-value-item-growth .careers-value-icon path:nth-of-type(2),
-.careers-value-item-growth .careers-value-icon path:nth-of-type(3) { fill:#acd2b8; stroke:#176b5e; stroke-width:1.6; }
-.careers-compass-north { fill:#bb9342; stroke:#684e1d; stroke-width:1.5; }
+.careers-value-item-compassion .careers-value-icon .heart-shape { fill:url(#heart-gradient); stroke:none; }
+.careers-value-item-leadership .careers-value-icon { color:#151511; }
+.careers-value-item-leadership .compass-rim,
+.careers-value-item-leadership .compass-bulge { fill:none; stroke:url(#compass-ring); stroke-width:1.7; }
+.careers-value-item-leadership .compass-bulge { stroke-linecap:round; }
+.careers-value-item-leadership .compass-inner { fill:none; stroke:#aa8a42; stroke-width:.8; }
+.careers-value-item-leadership .compass-ticks { fill:none; stroke:url(#compass-ring); stroke-width:1.1; stroke-linecap:round; }
+.careers-value-item-leadership .compass-horizon { fill:none; stroke:url(#compass-ring); stroke-width:1.2; stroke-linecap:round; }
+.careers-value-item-leadership .needle-north { fill:url(#compass-north); stroke:none; }
+.careers-value-item-leadership .needle-south { fill:url(#compass-south); stroke:none; }
+.careers-value-item-leadership .needle-secondary { fill:url(#compass-secondary); stroke:none; }
+.careers-value-item-leadership .compass-pin { fill:#faf9f6; stroke:url(#compass-ring); stroke-width:1.2; }
+.careers-value-item-growth .careers-value-icon { color:#254b37; }
+.careers-value-item-growth .sprout-leaf { fill:url(#sprout-green); stroke:none; }
+.careers-value-item-growth .sprout-vein { fill:none; stroke:#faf9f6; stroke-width:1.1; stroke-linecap:round; }
+.careers-value-item-growth .sprout-stem,
+.careers-value-item-growth .sprout-root { fill:none; stroke:url(#sprout-green); stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round; }
 .careers-value-copy {
  position:relative;
  flex:1;
