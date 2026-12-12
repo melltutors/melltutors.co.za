@@ -77,6 +77,8 @@
 }
 .careers-value {
  --value-panel:#0c2320;
+ width:100%;
+ flex:1;
  display:flex;
  flex-direction:column;
  min-width:0;
@@ -85,21 +87,28 @@
  color:#fff;
  background:var(--value-panel);
 }
+.careers-value-item {
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ min-width:0;
+}
 .careers-value-icon {
  display:block;
+ flex:none;
  width:52px;
  height:52px;
- color:#d8c58f;
+ margin:0 auto 20px;
  stroke:currentColor;
  stroke-width:1.8;
  stroke-linecap:round;
  stroke-linejoin:round;
  fill:none;
 }
-.careers-value > .careers-value-icon {
- flex:none;
- margin:30px auto 22px;
-}
+.careers-value-item-compassion .careers-value-icon { color:#f7f5ef; }
+.careers-value-item-leadership .careers-value-icon { color:#d8c58f; }
+.careers-value-item-growth .careers-value-icon { color:#9fcbb1; }
+.careers-compass-north { fill:currentColor; }
 .careers-value-copy {
  position:relative;
  flex:1;
