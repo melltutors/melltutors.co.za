@@ -105,10 +105,13 @@
  stroke-linejoin:round;
  fill:none;
 }
-.careers-value-item-compassion .careers-value-icon { color:#f7f5ef; }
-.careers-value-item-leadership .careers-value-icon { color:#d8c58f; }
-.careers-value-item-growth .careers-value-icon { color:#9fcbb1; }
-.careers-compass-north { fill:currentColor; }
+.careers-value-item-compassion .careers-value-icon { color:#0c2320; }
+.careers-value-item-compassion .careers-value-icon path:first-child { fill:#fff; stroke:#0c2320; stroke-width:2.2; }
+.careers-value-item-leadership .careers-value-icon { color:#876622; }
+.careers-value-item-growth .careers-value-icon { color:#176b5e; }
+.careers-value-item-growth .careers-value-icon path:nth-of-type(2),
+.careers-value-item-growth .careers-value-icon path:nth-of-type(3) { fill:#acd2b8; stroke:#176b5e; stroke-width:1.6; }
+.careers-compass-north { fill:#bb9342; stroke:#684e1d; stroke-width:1.5; }
 .careers-value-copy {
  position:relative;
  flex:1;
