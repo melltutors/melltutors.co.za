@@ -88,7 +88,7 @@
   </url>
   <url>
     <loc>https://melltutors.co.za/about.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://melltutors.co.za/images/experience/mell-community-campus-conversation.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/experience/mell-community-on-campus-steps.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/experience/wits-student-on-campus.webp</image:loc></image:image>
@@ -103,22 +103,18 @@
     <image:image><image:loc>https://melltutors.co.za/images/experience/mell-tutors-cap-worn.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/experience/black-mell-tutors-cap.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/experience/illustrated-student-writing-in-a-notebook.webp</image:loc></image:image>
-    <image:image><image:loc>https://melltutors.co.za/images/founder-wandile.webp</image:loc></image:image>
+    <image:image><image:loc>https://melltutors.co.za/images/wandile-nhlumayo-profile.webp</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://melltutors.co.za/founder.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <image:image><image:loc>https://melltutors.co.za/images/founder-wandile.webp</image:loc></image:image>
-  </url>
-  <url>
+<url>
     <loc>https://melltutors.co.za/careers.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://melltutors.co.za/images/mell-engineering-maths-tutoring-video-thumbnail.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/illustrated-tutors-working-at-a-chalkboard.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/illustrated-maths-study-group-at-a-chalkboard.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/mell-vera-reviewing-student-work.jpg</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/illustrated-maths-tutor-and-student-at-a-whiteboard.webp</image:loc></image:image>
     <image:image><image:loc>https://melltutors.co.za/images/experience/mell-engineering-maths-tutoring-class.webp</image:loc></image:image>
+    <image:image><image:loc>https://melltutors.co.za/images/wandile-nhlumayo-profile.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://melltutors.co.za/interest.html</loc>
@@ -126,12 +122,12 @@
   </url>
   <url>
     <loc>https://melltutors.co.za/maths-tutoring-in-action.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image><image:loc>https://melltutors.co.za/images/mell-engineering-maths-tutoring-video-thumbnail.webp</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://melltutors.co.za/images/mell-engineering-maths-tutoring-video-thumbnail.webp</video:thumbnail_loc>
       <video:title>Maths Tutoring in Action</video:title>
-      <video:description>Watch a short classroom clip of MELL founder Wandile Nhlumayo explaining maths at a chalkboard.</video:description>
+      <video:description>Watch Wandile Nhlumayo work through maths at a chalkboard during a MELL tutoring session.</video:description>
       <video:content_loc>https://melltutors.co.za/media/mell-engineering-maths-tutoring-session.mp4</video:content_loc>
       <video:duration>29</video:duration>
       <video:publication_date>2026-11-19T18:04:38+02:00</video:publication_date>

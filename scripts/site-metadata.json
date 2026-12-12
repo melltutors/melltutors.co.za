@@ -141,22 +141,10 @@
         "alt": "Four friends laughing together on the campus steps."
       },
       "description": "See what it feels like to learn with MELL Tutors, from first-year Engineering Maths sessions and Playbooks to the people you meet along the way.",
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "excludeImages": [
         "images/experience/mell-tutors-archival-recruitment-posters.webp"
       ]
-    },
-    "founder.html": {
-      "label": "Wandile Nhlumayo",
-      "parent": "about.html",
-      "image": {
-        "file": "images/founder-wandile.webp",
-        "width": 800,
-        "height": 1000,
-        "alt": "Portrait of Wandile Nhlumayo."
-      },
-      "description": "Meet Wandile Nhlumayo, founder of MELL Tutors, Wits Aeronautical Engineering student and author of the MELL Algebra and Calculus Playbooks.",
-      "updated": "2026-11-19"
     },
     "careers.html": {
       "label": "Careers",
@@ -167,7 +155,7 @@
         "alt": "Wandile Nhlumayo in front of a chalkboard during a MELL Maths tutoring session."
       },
       "description": "See how we work and teach at MELL Tutors. Tell us how you’d like to contribute and what you’re proud of.",
-      "updated": "2026-11-19"
+      "updated": "2026-12-12"
     },
     "interest.html": {
       "label": "Apply",
@@ -177,7 +165,7 @@
     "maths-tutoring-in-action.html": {
       "label": "Maths Tutoring in Action",
       "parent": "about.html",
-      "description": "Watch a short classroom clip of MELL founder Wandile Nhlumayo explaining maths at a chalkboard.",
+      "description": "Watch Wandile Nhlumayo work through maths at a chalkboard during a MELL tutoring session.",
       "image": {
         "file": "images/mell-engineering-maths-tutoring-video-thumbnail.webp",
         "width": 438,
@@ -189,7 +177,7 @@
         "uploadDate": "2026-11-19T18:04:38+02:00",
         "durationSeconds": 29
       },
-      "updated": "2026-11-19"
+      "updated": "2026-12-12"
     },
     "privacy.html": {
       "label": "Privacy Notice",

@@ -441,14 +441,8 @@
 .campaign-history { margin-top:24px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; }
 .campaign-history summary { cursor:pointer; color:var(--teal); }
 .campaign-history p { font-size:13px; margin-top:18px; }
-.founder-grid { display:grid; grid-template-columns:1.3fr .7fr; align-items:center; gap:95px; }
 .about-intro { padding-top:68px; }
 .about-intro h1 { font-size:clamp(46px,4.7vw,66px); }
-.founder-copy { margin-top:45px; max-width:57ch; }
-.founder-copy h2 { font-size:31px; font-style:normal; }
-.founder-copy .eyebrow { margin-top:15px; font-size:10px; }
-.founder-copy p:not(.eyebrow) { font-size:13px; color:var(--muted); margin-top:20px; }
-.founder-portrait { width:100%; max-height:520px; object-fit:cover; object-position:50% 20%; }
 .story-grid { display:grid; grid-template-columns:1fr 1fr; gap:100px; }
 .story-grid p:not(.eyebrow) { margin-top:24px; font-size:14px; }
 .story-section p:not(.eyebrow) { color:var(--muted); }
@@ -478,8 +472,7 @@
 .prose a { color:var(--teal); overflow-wrap:anywhere; }
 @media(max-width:1050px) {
  .method-grid,.story-grid { gap:60px; }
- .founder-grid { gap:50px; }
- .offer-card { padding:32px; }
+.offer-card { padding:32px; }
  .offer-card h2 { font-size:37px; }
  .product-card { grid-template-columns:125px 1fr; column-gap:25px; }
  .products-grid { gap:40px; }
@@ -555,12 +548,9 @@
  .offer-price { font-size:37px; }
  .offer-context { padding-block:60px; }
  .offer-context h2 { font-size:37px; }
- .founder-grid { grid-template-columns:1fr; gap:36px; }
- .about-intro { padding-top:45px; }
+.about-intro { padding-top:45px; }
  .about-intro h1 { font-size:48px; }
- .founder-copy { margin-top:35px; }
- .founder-portrait { max-width:350px; max-height:420px; }
- .story-grid h2 { font-size:38px; }
+.story-grid h2 { font-size:38px; }
  .career-facts { padding:20px 25px; display:grid; grid-template-columns:1fr; }
  .career-facts p:not(.eyebrow) { font-size:12px; }
  .career-facts strong { display:inline; font-family:var(--label); font-size:16px; margin-right:6px; }
@@ -695,4 +685,33 @@
  .offer-card-content .guarantee p{font-size:10px}
  .offer-bonus{margin-top:13px;padding-top:12px}
  .offer-card-content>.button{margin-top:22px;width:100%;justify-content:center}
+}
+
+.team-section { background:var(--warm); }
+.team-section-inner { display:flex; flex-direction:column; align-items:center; text-align:center; }
+.team-section-inner>h2 { margin-bottom:36px; }
+.team-card {
+ width:min(100%, 410px);
+ overflow:hidden;
+ background:var(--paper);
+ border:1px solid #d6dad3;
+ border-radius:5px;
+ box-shadow:0 16px 34px #1b272014;
+}
+.team-card>img {
+ width:100%;
+ aspect-ratio:1 / 1;
+ object-fit:cover;
+ object-position:center 28%;
+ border-radius:0;
+}
+.team-card-copy { padding:26px 28px 30px; text-align:center; }
+.team-card-copy h3 { font-size:clamp(27px, 2.4vw, 34px); }
+.team-position { margin-top:8px; color:var(--teal); font:500 12px/1.5 var(--label); letter-spacing:.045em; }
+.team-bio { max-width:38ch; margin:16px auto 0; color:var(--muted); font-size:13px; line-height:1.75; }
+@media(max-width:760px) {
+ .team-section { padding-block:64px; }
+ .team-section-inner>h2 { margin-bottom:28px; }
+ .team-card-copy { padding:22px 22px 25px; }
+ .team-bio { font-size:12px; }
 }

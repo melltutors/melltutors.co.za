@@ -1,6 +1,5 @@
-/* Experience and founder pages */
-.experience main,
-.experience-bio main {
+/* Experience page styles */
+.experience main {
  margin-top: calc(-1 * var(--site-header-height) - 1px);
  --xp-cream: #fbf6ed;
  --xp-wine: #521822;
@@ -13,11 +12,8 @@
  margin-inline: auto;
 }
 .experience main h2,
-.experience main h3,
-.experience-bio main h1,
-.experience-bio main h2 { font-style: normal; }
-.experience main img,
-.experience-bio main img { width: 100%; }
+.experience main h3 { font-style: normal; }
+.experience main img { width: 100%; }
 .xp-link {
  display: inline-flex;
  align-items: center;
@@ -28,10 +24,8 @@
  font-weight: 500;
  color: var(--xp-green);
 }
-.xp-link svg,
-.xp-founder-link svg { transition: transform .2s ease; flex: none; }
-.xp-link:hover svg,
-.xp-founder-link:hover svg { transform: translate(3px, -3px); }
+.xp-link svg { transition: transform .2s ease; flex: none; }
+.xp-link:hover svg { transform: translate(3px, -3px); }
 
 .xp-hero {
  position: relative;
@@ -89,8 +83,7 @@
 
 .xp-community,
 .xp-belong-grid,
-.xp-mission,
-.xp-bio {
+.xp-mission {
  display: grid;
  align-items: center;
  gap: clamp(32px, 6.1vw, 90px);
@@ -107,8 +100,7 @@
 .xp-community-copy > p,
 .xp-method-detail > p,
 .xp-playbook-copy > p,
-.xp-name,
-.xp-bio-copy p {
+.xp-name {
  color: var(--xp-copy);
  font-size: clamp(14px, 1.25vw, 17px);
  line-height: 1.75;
@@ -318,48 +310,11 @@
 }
 .xp-name { grid-column: 2; max-width: 54ch; }
 
-.xp-founder { border-top: 1px solid #d9d9d0; padding-block: 22px 48px; }
-.xp-founder-link {
- display: grid;
- grid-template-columns: clamp(62px, 7.5vw, 102px) minmax(0, 1fr) 20px;
- align-items: center;
- gap: clamp(14px, 2.2vw, 32px);
- max-width: 590px;
- text-decoration: none;
-}
-.xp-founder-link img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center 36%; }
-.xp-founder-link h2 { font-size: clamp(26px, 3.1vw, 44px); margin-top: 4px; }
-.xp-founder-link p:last-child { color: var(--xp-copy); margin-top: 5px; font: 15px/1.35 var(--label); }
-.xp-founder-link:is(:hover,:focus-visible) h2 { text-decoration: underline; text-decoration-thickness: 1px; }
-.xp-founder-link > svg { color: var(--xp-green); }
 .xp-closing { background: #e3ede6; padding-block: clamp(36px, 4.5vw, 64px); }
 .xp-closing .xp-wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px 35px; }
 .xp-closing h2 { font-size: clamp(32px, 4vw, 55px); }
 .xp-closing p { font-size: 14px; margin-top: 10px; color: var(--xp-copy); }
 .xp-closing .button { flex: none; }
-
-.xp-bio-banner {
- position: relative;
- isolation: isolate;
- color: var(--xp-cream);
- padding: calc(var(--site-header-height) + clamp(25px, 5vw, 70px)) 0 clamp(40px, 7vw, 104px);
- background: #261f1b;
-}
-.xp-bio-banner img,
-.xp-bio-banner::before { position: absolute; inset: 0; height: 100%; }
-.xp-bio-banner img { object-fit: cover; object-position: center 35%; z-index: -2; }
-.xp-bio-banner::before { content: ""; z-index: -1; background: #19130f55; }
-.xp-bio-banner .xp-link { color: inherit; margin-bottom: 12px; }
-.xp-bio-banner h1 { font-size: clamp(45px, 7vw, 103px); }
-.xp-bio-banner p { margin-top: 15px; }
-.xp-bio {
- grid-template-columns: minmax(0, .75fr) minmax(0, 1fr);
- padding-block: var(--xp-space);
-}
-.xp-bio > img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 24%; }
-.xp-bio h2 { font-size: clamp(38px, 4.8vw, 70px); }
-.xp-bio-copy p { margin-top: 17px; }
-.xp-bio .xp-link { margin-top: 12px; }
 
 @media (max-width: 1000px) {
  .xp-belong-grid,
@@ -389,12 +344,10 @@
 
  .xp-community,
  .xp-belong-grid,
- .xp-mission,
- .xp-bio { grid-template-columns: minmax(0, 1fr); }
+ .xp-mission { grid-template-columns: minmax(0, 1fr); }
  .xp-community h2 { font-size: clamp(35px, 7vw, 51px); }
  .xp-poster,
- .xp-mission-poster,
- .xp-bio > img { max-width: 500px; }
+ .xp-mission-poster { max-width: 500px; }
  .xp-poster h2 { font-size: clamp(40px, 10.6vw, 69px); }
  .xp-method-grid { grid-template-columns: minmax(0, 1fr); }
  .xp-method-grid > h2 { margin-bottom: 13px; }
@@ -416,8 +369,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
- .xp-link svg,
- .xp-founder-link svg { transition: none; }
+ .xp-link svg { transition: none; }
 }
 .xp-closing .button.primary { background: var(--promo-red); }
 .xp-closing .button.primary:hover { background: var(--promo-red-hover); }
