@@ -96,33 +96,30 @@
 .careers-value-icon {
  display:block;
  flex:none;
- width:96px;
- height:96px;
- margin:0 auto 20px;
+ width:120px;
+ height:120px;
+ margin:0 auto;
  stroke:currentColor;
- stroke-width:1.8;
+ stroke-width:2;
  stroke-linecap:round;
  stroke-linejoin:round;
  fill:none;
 }
-.careers-value-item-compassion .careers-value-icon { color:#0c2320; }
-.careers-value-item-compassion .careers-value-icon .heart-shape { fill:url(#heart-gradient); stroke:none; }
-.careers-value-item-leadership .careers-value-icon { color:#151511; }
+.careers-value-item-compassion .careers-value-icon { color:#78374c; }
+.careers-value-item-compassion .heart-shape { fill:url(#heart-gradient); stroke:none; }
+.careers-value-item-leadership .careers-value-icon { color:#151b19; }
 .careers-value-item-leadership .compass-rim,
-.careers-value-item-leadership .compass-bulge { fill:none; stroke:url(#compass-ring); stroke-width:1.7; }
+.careers-value-item-leadership .compass-bulge { fill:none; stroke:#555d58; stroke-width:1.9; }
 .careers-value-item-leadership .compass-bulge { stroke-linecap:round; }
-.careers-value-item-leadership .compass-inner { fill:none; stroke:#aa8a42; stroke-width:.8; }
-.careers-value-item-leadership .compass-ticks { fill:none; stroke:url(#compass-ring); stroke-width:1.1; stroke-linecap:round; }
-.careers-value-item-leadership .compass-horizon { fill:none; stroke:url(#compass-ring); stroke-width:1.2; stroke-linecap:round; }
-.careers-value-item-leadership .needle-north { fill:url(#compass-north); stroke:none; }
-.careers-value-item-leadership .needle-south { fill:url(#compass-south); stroke:none; }
-.careers-value-item-leadership .needle-secondary { fill:url(#compass-secondary); stroke:none; }
-.careers-value-item-leadership .compass-pin { fill:#faf9f6; stroke:url(#compass-ring); stroke-width:1.2; }
-.careers-value-item-growth .careers-value-icon { color:#254b37; }
-.careers-value-item-growth .sprout-leaf { fill:url(#sprout-green); stroke:none; }
-.careers-value-item-growth .sprout-vein { fill:none; stroke:#faf9f6; stroke-width:1.1; stroke-linecap:round; }
+.careers-value-item-leadership .compass-ticks { fill:none; stroke:#151b19; stroke-width:1.8; stroke-linecap:round; }
+.careers-value-item-leadership .compass-needle-north { fill:#17695e; stroke:none; }
+.careers-value-item-leadership .compass-needle-south { fill:#105348; stroke:none; }
+.careers-value-item-leadership .compass-pin { fill:#faf9f6; stroke:#151b19; stroke-width:1.5; }
+.careers-value-item-growth .careers-value-icon { color:#17695e; }
+.careers-value-item-growth .sprout-leaf { fill:url(#sprout-teal); stroke:none; }
+.careers-value-item-growth .sprout-vein { fill:none; stroke:#faf9f6; stroke-width:1.5; stroke-linecap:round; }
 .careers-value-item-growth .sprout-stem,
-.careers-value-item-growth .sprout-root { fill:none; stroke:url(#sprout-green); stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round; }
+.careers-value-item-growth .sprout-root { fill:none; stroke:url(#sprout-teal); stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
 .careers-value-copy {
  position:relative;
  flex:1;
